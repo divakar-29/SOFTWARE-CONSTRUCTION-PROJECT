@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>TextWave — Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="dashboard.html" class="nb"><div class="nb-ico"><i class="fa-solid fa-message"></i></div><span class="nb-nm">TextWave</span></a>
+  <div class="nav-links">
+    <a href="dashboard.html" class="active"><i class="fa fa-gauge"></i> Dashboard</a>
+    <a href="inbox.html"><i class="fa fa-inbox"></i> Inbox</a>
+    <a href="#"><i class="fa fa-address-book"></i> Contacts</a>
+    <a href="index.html"><i class="fa fa-right-from-bracket"></i> Logout</a>
+  </div>
+  <div class="nav-user">
+    <div class="notif-btn"><i class="fa fa-bell"></i><div class="ndot"></div></div>
+    <div class="user-chip">
+      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt=""/>
+      <span>Arjun S.</span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO BANNER -->
+<div class="dash-hero">
+  <div class="dash-hero-bg"></div>
+  <div class="dash-hero-overlay"></div>
+  <div class="dash-hero-content">
+    <div class="dash-greeting">👋 Good Morning</div>
+    <h1 class="dash-title">Hello, <span>Arjun Sharma</span></h1>
+    <p class="dash-sub">You have 5 unread messages and 2 pending deliveries.</p>
+    <div class="stats-row">
+      <div class="stat-tile"><div class="stat-ico ico-r"><i class="fa fa-paper-plane"></i></div><div><div class="stat-val">142</div><div class="stat-lbl">Messages Sent</div></div></div>
+      <div class="stat-tile"><div class="stat-ico ico-c"><i class="fa fa-inbox"></i></div><div><div class="stat-val">87</div><div class="stat-lbl">Received</div></div></div>
+      <div class="stat-tile"><div class="stat-ico ico-g"><i class="fa fa-check-double"></i></div><div><div class="stat-val">139</div><div class="stat-lbl">Delivered</div></div></div>
+      <div class="stat-tile"><div class="stat-ico ico-b"><i class="fa fa-address-book"></i></div><div><div class="stat-val">31</div><div class="stat-lbl">Contacts</div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="page-body">
+  <div class="two-col">
+
+    <!-- COMPOSE -->
+    <div class="glass-card">
+      <div class="card-head">
+        <div class="ch-ico ico-r"><i class="fa fa-pen-to-square"></i></div>
+        <div><div class="ch-title">Compose New Message</div><div class="ch-sub">Send to any number worldwide</div></div>
+      </div>
+      <div class="two-row">
+        <div class="field"><label><i class="fa fa-phone"></i> Recipient Number</label><div class="iw"><i class="fa fa-phone"></i><input type="tel" placeholder="+91 98765 43210"/></div></div>
+        <div class="field"><label><i class="fa fa-id-badge"></i> Sender ID (optional)</label><div class="iw"><i class="fa fa-id-badge"></i><input type="text" placeholder="e.g. TXTWAV"/></div></div>
+      </div>
+      <div class="field"><label><i class="fa fa-comment-dots"></i> Your Message</label>
+        <div class="iw"><i class="fa fa-comment-dots" style="top:1.1rem;transform:none;"></i>
+          <textarea placeholder="Type your SMS message here... Keep it under 160 characters for standard SMS rates."></textarea>
+        </div>
+        <div class="char-c"><i class="fa fa-info-circle"></i> 0 / 160 characters</div>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.3rem;">
+        <a href="inbox.html" class="btn-s btn-s-p"><i class="fa fa-paper-plane"></i> Send Now</a>
+        <a href="#" class="btn-s btn-s-g"><i class="fa fa-clock-rotate-left"></i> Schedule</a>
+        <a href="#" class="btn-s btn-s-g"><i class="fa fa-file-import"></i> Bulk Send</a>
+      </div>
+    </div>
+
+    <!-- QUICK CONTACTS -->
+    <div class="glass-card">
+      <div class="card-head">
+        <div class="ch-ico ico-c"><i class="fa fa-users"></i></div>
+        <div><div class="ch-title">Quick Contacts</div><div class="ch-sub">Message recent contacts fast</div></div>
+      </div>
+      <div class="contact-list">
+        <div class="c-item">
+          <img src="https://images.unsplash.com/photo-1499952127939-9bbf5af6c51c?w=80&q=80" alt=""/>
+          <div><div class="c-name">Priya Balaji</div><div class="c-num">+91 77001 99876</div></div>
+          <a href="#" class="c-act"><i class="fa fa-paper-plane"></i></a>
+        </div>
+        <div class="c-item">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&q=80" alt=""/>
+          <div><div class="c-name">Sunita Ma'am</div><div class="c-num">+91 94001 55432</div></div>
+          <a href="#" class="c-act"><i class="fa fa-paper-plane"></i></a>
+        </div>
+        <div class="c-item">
+          <img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=80&q=80" alt=""/>
+          <div><div class="c-name">Ravi Kumar</div><div class="c-num">+91 98001 12345</div></div>
+          <a href="#" class="c-act"><i class="fa fa-paper-plane"></i></a>
+        </div>
+        <div class="c-item">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt=""/>
+          <div><div class="c-name">Meera Nair</div><div class="c-num">+91 80001 34567</div></div>
+          <a href="#" class="c-act"><i class="fa fa-paper-plane"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK ACTIONS -->
+  <div class="glass-card">
+    <div class="card-head">
+      <div class="ch-ico ico-g"><i class="fa fa-bolt"></i></div>
+      <div><div class="ch-title">Quick Actions</div><div class="ch-sub">Everything you need, one click away</div></div>
+    </div>
+    <div class="qa-grid">
+      <a href="inbox.html" class="qa"><div class="qa-ico ico-c"><i class="fa fa-inbox"></i></div><span class="qa-lbl">View Inbox</span></a>
+      <a href="#" class="qa"><div class="qa-ico ico-b"><i class="fa fa-chart-line"></i></div><span class="qa-lbl">Analytics</span></a>
+      <a href="#" class="qa"><div class="qa-ico ico-g"><i class="fa fa-users"></i></div><span class="qa-lbl">Manage Groups</span></a>
+      <a href="#" class="qa"><div class="qa-ico" style="background:rgba(255,107,107,.12);color:var(--danger);"><i class="fa fa-gear"></i></div><span class="qa-lbl">Settings</span></a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

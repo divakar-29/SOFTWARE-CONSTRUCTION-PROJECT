@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TextWave — Inbox</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-brand">TextWave</div>
+    <div class="nav-links">
+      <a href="dashboard.html"><i class="fa fa-gauge"></i> Dashboard</a>
+      <a href="inbox.html" class="active"><i class="fa fa-inbox"></i> Inbox</a>
+      <a href="index.html"><i class="fa fa-right-from-bracket"></i> Logout</a>
+    </div>
+    <div class="nav-user">
+      <div class="avatar">AS</div>
+      <span style="font-size:0.9rem; color:var(--muted);">Arjun Sharma</span>
+    </div>
+  </nav>
+
+  <div class="page-wrap">
+    <div class="page-title">Messages</div>
+    <div class="page-sub">Your inbox and sent messages</div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <a href="#" class="tab active"><i class="fa fa-inbox"></i> &nbsp;Inbox (5)</a>
+      <a href="#" class="tab"><i class="fa fa-paper-plane"></i> &nbsp;Sent (7)</a>
+      <a href="#" class="tab"><i class="fa fa-trash"></i> &nbsp;Deleted</a>
+    </div>
+
+    <!-- Received Messages -->
+    <div class="card">
+      <div class="card-title"><i class="fa fa-inbox"></i> Received Messages</div>
+
+      <div class="msg-item">
+        <div class="msg-avatar">RK</div>
+        <div class="msg-body">
+          <div class="msg-name">Ravi Kumar &nbsp;<span class="badge">New</span></div>
+          <div class="msg-preview">Hey! Are you free this evening? Let's catch up for coffee near MG Road.</div>
+          <div class="msg-meta"><i class="fa fa-clock"></i> Today, 10:32 AM &nbsp;|&nbsp; +91 98001 12345</div>
+        </div>
+        <a href="#" class="btn btn-danger"><i class="fa fa-trash"></i> Delete</a>
+      </div>
+
+      <div class="msg-item">
+        <div class="msg-avatar" style="background:linear-gradient(135deg,#7c3aed,#db2777);">PB</div>
+        <div class="msg-body">
+          <div class="msg-name">Priya Bala &nbsp;<span class="badge">New</span></div>
+          <div class="msg-preview">Your OTP for login is 847291. Do not share it with anyone. Valid for 10 mins.</div>
+          <div class="msg-meta"><i class="fa fa-clock"></i> Today, 9:15 AM &nbsp;|&nbsp; +91 77001 99876</div>
+        </div>
+        <a href="#" class="btn btn-danger"><i class="fa fa-trash"></i> Delete</a>
+      </div>
+
+      <div class="msg-item">
+        <div class="msg-avatar" style="background:linear-gradient(135deg,#22d3a5,#0891b2);">HD</div>
+        <div class="msg-body">
+          <div class="msg-name">HDFC Bank</div>
+          <div class="msg-preview">Rs.2,500 debited from a/c XX4321. Bal: Rs.18,400. If not done by you, call 1800-XXX.</div>
+          <div class="msg-meta"><i class="fa fa-clock"></i> Yesterday, 3:40 PM &nbsp;|&nbsp; HDFCBK</div>
+        </div>
+        <a href="#" class="btn btn-danger"><i class="fa fa-trash"></i> Delete</a>
+      </div>
+
+      <div class="msg-item">
+        <div class="msg-avatar" style="background:linear-gradient(135deg,#f59e0b,#ef4444);">SM</div>
+        <div class="msg-body">
+          <div class="msg-name">Sunita Ma'am</div>
+          <div class="msg-preview">Class postponed to 4 PM tomorrow. Please inform others in the group.</div>
+          <div class="msg-meta"><i class="fa fa-clock"></i> Yesterday, 11:00 AM &nbsp;|&nbsp; +91 94001 55432</div>
+        </div>
+        <a href="#" class="btn btn-danger"><i class="fa fa-trash"></i> Delete</a>
+      </div>
+
+      <div class="msg-item">
+        <div class="msg-avatar" style="background:linear-gradient(135deg,#8b5cf6,#06b6d4);">AM</div>
+        <div class="msg-body">
+          <div class="msg-name">Amazon</div>
+          <div class="msg-preview">Your order #405-778-2291 has been shipped! Expected delivery: May 6. Track now.</div>
+          <div class="msg-meta"><i class="fa fa-clock"></i> May 3, 6:20 PM &nbsp;|&nbsp; AMAZON</div>
+        </div>
+        <a href="#" class="btn btn-danger"><i class="fa fa-trash"></i> Delete</a>
+      </div>
+    </div>
+
+    <!-- Sent Messages -->
+    <div class="card">
+      <div class="card-title"><i class="fa fa-paper-plane"></i> Sent Messages</div>
+
+      <div class="msg-item">
+        <div class="msg-avatar" style="background:var(--border); color:var(--accent);">To</div>
+        <div class="msg-body">
+          <div class="msg-name">To: +91 98001 12345 &nbsp;<span class="sent-tag"><i class="fa fa-check-double"></i> Delivered</span></div>
+          <div class="msg-preview">Sure! I'll be at the café by 6 PM. See you then! 😊</div>
+          <div class="msg-meta"><i class="fa fa-clock"></i> Today, 10:45 AM</div>
+        </div>
+        <a href="#" class="btn btn-danger"><i class="fa fa-trash"></i> Delete</a>
+      </div>
+
+      <div class="msg-item">
+        <div class="msg-avatar" style="background:var(--border); color:var(--accent);">To</div>
+        <div class="msg-body">
+          <div class="msg-name">To: +91 94001 55432 &nbsp;<span class="sent-tag"><i class="fa fa-check-double"></i> Delivered</span></div>
+          <div class="msg-preview">Thank you ma'am! I'll let everyone know about the class change.</div>
+          <div class="msg-meta"><i class="fa fa-clock"></i> Yesterday, 11:08 AM</div>
+        </div>
+        <a href="#" class="btn btn-danger"><i class="fa fa-trash"></i> Delete</a>
+      </div>
+
+      <div style="text-align:center; padding:1rem 0 0.2rem;">
+        <a href="dashboard.html" class="btn btn-primary" style="width:auto; padding:0.7rem 2rem;">
+          <i class="fa fa-pen-to-square"></i> Compose New Message
+        </a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
